@@ -1,5 +1,5 @@
 {
-  "project": "KotlinProject",
+  "project": "helal",
   "platform": "ios",
   "github": {
     "owner": "gfhelalkhan-ui",
@@ -8,9 +8,7 @@
   "provider": "github",
   "codemagic": {},
   "bitrise": {},
-  "ios": {
-    "path": "builder ios build"
-  },
+  "ios": {},
   "flutter": {
     "watch": {}
   },
