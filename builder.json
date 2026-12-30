@@ -1,0 +1,22 @@
+{
+  "project": "KotlinProject",
+  "platform": "ios",
+  "github": {
+    "owner": "gfhelalkhan-ui",
+    "repo": "kotlinproject"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {
+    "path": "builder ios build"
+  },
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {
+    "jdkVersion": "17"
+  },
+  "mobai": {}
+}
